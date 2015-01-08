@@ -1,0 +1,1 @@
+In PlayTimeLimiter there are multiple configurable settings.
